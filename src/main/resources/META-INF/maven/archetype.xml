@@ -1,0 +1,9 @@
+<archetype>
+  <id>Practice_Java</id>
+  <sources>
+    <source packaged="true">src/main/java/App.java</source>
+  </sources>
+  <testSources>
+    <source packaged="true">src/test/java/AppTest.java</source>
+  </testSources>
+</archetype>
